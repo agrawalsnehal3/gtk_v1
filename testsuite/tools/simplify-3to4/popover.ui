@@ -1,0 +1,5 @@
+<interface>
+  <object class="GtkPopover" id="popover">
+    <property name="modal">0</property>
+  </object>
+</interface>

@@ -1,0 +1,9 @@
+<interface>
+  <object class="GtkWindow">
+    <child>
+      <object class="GtkImage">
+        <property name="pixbuf">test.svg</property>
+      </object>
+    </child>
+  </object>
+</interface>

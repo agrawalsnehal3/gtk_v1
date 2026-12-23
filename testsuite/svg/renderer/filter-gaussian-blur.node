@@ -1,0 +1,10 @@
+clip {
+  clip: 14 14 72 72;
+  child: blur {
+    radius: 3;
+    child: color {
+      bounds: 20 20 60 60;
+      color: rgb(0,0,255);
+    }
+  }
+}

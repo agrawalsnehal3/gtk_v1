@@ -1,0 +1,10 @@
+<interface>
+  <object class="GtkWindow" id="window1">
+    <property name="decorated">0</property>
+    <property name="name">reference</property>
+    <child>
+      <object class="GtkViewport" id="viewport1">
+      </object>
+    </child>
+  </object>
+</interface>

@@ -1,0 +1,6 @@
+<interface>
+  <object class="GtkWindow" id="window1">
+    <property name="can_focus">False</property>
+    <property name="decorated">0</property>
+  </object>
+</interface>

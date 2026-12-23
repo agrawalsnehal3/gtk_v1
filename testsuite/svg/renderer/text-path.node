@@ -1,0 +1,435 @@
+stroke {
+  child: color {
+    bounds: 19.5 9.5 261 71;
+    color: rgb(0,0,0);
+  }
+  path: "M 20 80 Q 150 10, 280 80";
+  line-width: 1;
+  line-cap: butt;
+  line-join: miter;
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(24.7782, 77.4744) rotate(332.586) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(34.3347, 72.7069) rotate(334.402) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(43.8911, 68.3176) rotate(336.274) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(53.4476, 64.3067) rotate(338.202) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(63.004, 60.674) rotate(340.184) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(72.5605, 57.4196) rotate(342.216) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(82.117, 54.5434) rotate(344.295) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(91.6734, 52.0455) rotate(346.418) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(101.23, 49.9259) rotate(348.58) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(110.786, 48.1846) rotate(350.774) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(120.343, 46.8216) rotate(352.997) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(129.899, 45.8368) rotate(355.241) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(139.456, 45.2303) rotate(357.499) translate(-5, -20);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,128,0);
+  }
+  mask: transform {
+    transform: translate(139.456, 45.2303) rotate(357.499) translate(-5, -20);
+    child: fill {
+      child: color {
+        bounds: 0 7 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 7 L 10 7 L 10 8 L 0 8 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(149.012, 45.002) rotate(359.766) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,128,0);
+  }
+  mask: transform {
+    transform: translate(149.012, 45.002) rotate(359.766) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 7 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 7 L 10 7 L 10 8 L 0 8 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(158.569, 45.1521) rotate(2.03264) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,128,0);
+  }
+  mask: transform {
+    transform: translate(158.569, 45.1521) rotate(2.03264) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 7 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 7 L 10 7 L 10 8 L 0 8 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(168.125, 45.6804) rotate(4.29338) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,128,0);
+  }
+  mask: transform {
+    transform: translate(168.125, 45.6804) rotate(4.29338) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 7 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 7 L 10 7 L 10 8 L 0 8 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(177.682, 46.5869) rotate(6.54081) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,128,0);
+  }
+  mask: transform {
+    transform: translate(177.682, 46.5869) rotate(6.54081) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 7 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 7 L 10 7 L 10 8 L 0 8 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(187.238, 47.8718) rotate(8.76821) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,128,0);
+  }
+  mask: transform {
+    transform: translate(187.238, 47.8718) rotate(8.76821) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 7 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 7 L 10 7 L 10 8 L 0 8 Z";
+      fill-rule: winding;
+    }
+  }
+}
+mask {
+  source: color {
+    bounds: 19.7782 25.2303 370.222 54.7697;
+    color: rgb(0,0,0);
+  }
+  mask: transform {
+    transform: translate(196.794, 49.5349) rotate(10.9692) translate(-5, -14);
+    child: fill {
+      child: color {
+        bounds: 0 15 10 1;
+        color: rgb(0,0,0);
+      }
+      path: "M 0 15 L 10 15 L 10 16 L 0 16 Z";
+      fill-rule: winding;
+    }
+  }
+}
